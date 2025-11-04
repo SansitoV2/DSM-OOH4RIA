@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+		<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2"
+		                   assembly="RateGameGen.Infraestructure"
+		                   namespace="RateGameGen.Infraestructure.EN.RateDaGame">
+		    
+		    
+			
+				<class name="UsuarioNH" table="Usuario"> 
+				  	
+						<id name="Id" column="idUsuario" type="integer"> 
+							<generator class="hilo"/>
+						</id>
+			
+					
+					<property name="Nombre" type="string"> 
+						<column name="nombre"  not-null="true"/>
+					</property>
+					<property name="Email" type="string"> 
+						<column name="email"  not-null="true"/>
+					</property>
+					<property name="Contrasenya" type="string"> 
+						<column name="contrasenya"  not-null="true"/>
+					</property>
+					<property name="Valoracion" > 
+						<column name="valoracion"  not-null="true"/>
+					</property>
+			
+			
+			
+			
+			
+			
+		  			
+						<bag name="Lista" >
+							<key>
+							
+								
+								<column name="FK_idUsuario_idUsuario"/>
+					      	</key>
+							<one-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.ListaNH"/>
+					    </bag>
+					
+			
+			
+		  			
+						<bag name="Valoracion_0" >
+							<key>
+							
+								
+								<column name="FK_idUsuario_idUsuario"/>
+					      	</key>
+							<one-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.ValoracionNH"/>
+					    </bag>
+					
+			
+		  			
+						<bag name="Notificacion" >
+							<key>
+							
+								
+								<column name="FK_idUsuario_idUsuario"/>
+					      	</key>
+							<one-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.NotificacionNH"/>
+					    </bag>
+					
+			
+		  			
+						<bag name="Usuario" table="[usuario_usuario_0]" inverse="true" >
+							<key>
+								
+									<column name="FK_idUsuario_idUsuario"/> 
+							</key>
+      						<many-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.UsuarioNH">
+									<column name="FK_idUsuario_idUsuario_0"/> 
+      						</many-to-many>
+    					</bag>
+			
+		  			
+						<bag name="Usuario_0" table="[usuario_usuario_0]"  >
+							<key>
+								
+									<column name="FK_idUsuario_idUsuario_0"/> 
+							</key>
+      						<many-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.UsuarioNH">
+									<column name="FK_idUsuario_idUsuario"/> 
+      						</many-to-many>
+    					</bag>
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+		
+		 </class>	
+		  
+		  <query name="UsuarioNHReadAllHQL">from UsuarioNH</query>
+		</hibernate-mapping>
+	

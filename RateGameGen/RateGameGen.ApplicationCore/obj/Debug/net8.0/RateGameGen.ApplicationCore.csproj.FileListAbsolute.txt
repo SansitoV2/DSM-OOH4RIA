@@ -1,0 +1,12 @@
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\bin\Debug\net8.0\RateGameGen.ApplicationCore.deps.json
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\bin\Debug\net8.0\RateGameGen.ApplicationCore.dll
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\bin\Debug\net8.0\RateGameGen.ApplicationCore.pdb
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\obj\Debug\net8.0\RateGameGen.ApplicationCore.csproj.AssemblyReference.cache
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\obj\Debug\net8.0\RateGameGen.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\obj\Debug\net8.0\RateGameGen.ApplicationCore.AssemblyInfoInputs.cache
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\obj\Debug\net8.0\RateGameGen.ApplicationCore.AssemblyInfo.cs
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\obj\Debug\net8.0\RateGameGen.ApplicationCore.csproj.CoreCompileInputs.cache
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\obj\Debug\net8.0\RateGameGen.ApplicationCore.dll
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\obj\Debug\net8.0\refint\RateGameGen.ApplicationCore.dll
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\obj\Debug\net8.0\RateGameGen.ApplicationCore.pdb
+C:\OOH4RIA\DSM2025\RateGameGen\RateGameGen.ApplicationCore\obj\Debug\net8.0\ref\RateGameGen.ApplicationCore.dll

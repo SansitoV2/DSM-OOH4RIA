@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8" ?>
+		<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2"
+		                   assembly="RateGameGen.Infraestructure"
+		                   namespace="RateGameGen.Infraestructure.EN.RateDaGame">
+		    
+		    
+			
+				<class name="JuegoNH" table="Juego"> 
+				  	
+						<id name="Id" column="idJuego" type="integer"> 
+							<generator class="hilo"/>
+						</id>
+			
+					
+					<property name="Nombre" type="string"> 
+						<column name="nombre"  not-null="true"/>
+					</property>
+					<property name="Fecha_subida" type="date"> 
+						<column name="fecha_subida"  not-null="true"/>
+					</property>
+					<property name="Punt_media" > 
+						<column name="punt_media"  not-null="true"/>
+					</property>
+			
+			
+			
+		  			
+						<bag name="Lista" table="[juego_lista]"  >
+							<key>
+								
+									<column name="FK_idJuego_idJuego"/> 
+							</key>
+      						<many-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.ListaNH">
+									<column name="FK_idLista_idLista"/> 
+      						</many-to-many>
+    					</bag>
+			
+			
+			
+			
+		  			
+						<bag name="Valoracion" >
+							<key>
+							
+								
+								<column name="FK_idJuego_idJuego"/>
+					      	</key>
+							<one-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.ValoracionNH"/>
+					    </bag>
+					
+			
+		  			
+						<bag name="Plataforma" table="[plataforma_juego]" inverse="true" >
+							<key>
+								
+									<column name="FK_idJuego_idJuego"/> 
+							</key>
+      						<many-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.PlataformaNH">
+									<column name="FK_idPlataforma_idPlataforma"/> 
+      						</many-to-many>
+    					</bag>
+			
+		  			
+						<bag name="Genero" table="[juego_genero]"  >
+							<key>
+								
+									<column name="FK_idJuego_idJuego"/> 
+							</key>
+      						<many-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.GeneroNH">
+									<column name="FK_idGenero_idGenero"/> 
+      						</many-to-many>
+    					</bag>
+					
+					
+					
+					
+					
+					
+					
+					
+		
+		 </class>	
+		  
+		  <query name="JuegoNHReadAllHQL">from JuegoNH</query>
+		</hibernate-mapping>
+	

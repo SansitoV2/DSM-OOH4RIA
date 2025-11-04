@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+		<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2"
+		                   assembly="RateGameGen.Infraestructure"
+		                   namespace="RateGameGen.Infraestructure.EN.RateDaGame">
+		    
+		    
+			
+				<class name="ValoracionNH" table="Valoracion"> 
+				  	
+						<id name="Id" column="idValoracion" type="integer"> 
+							<generator class="hilo"/>
+						</id>
+			
+					
+					<bag name="Puntuacion" table="puntuacion"> 
+						<key>
+						</key>
+						<element column="Puntuacion" type="integer"/> 
+    				</bag>
+					<property name="Resenya" type="string"> 
+						<column name="resenya"  not-null="true"/>
+					</property>
+			
+			
+			
+			
+			
+		  			
+						<many-to-one name="Usuario" class="RateGameGen.Infraestructure.EN.RateDaGame.UsuarioNH" >	
+								<column name="FK_idUsuario_idUsuario"/> 
+						</many-to-one>
+											 					
+			
+		  			
+						<many-to-one name="Juego" class="RateGameGen.Infraestructure.EN.RateDaGame.JuegoNH" >	
+								<column name="FK_idJuego_idJuego"/> 
+						</many-to-one>
+											 					
+			
+		  			
+					
+							   <one-to-one name="Notificacion" class="RateGameGen.Infraestructure.EN.RateDaGame.NotificacionNH" property-ref="Valoracion" />							
+					 
+						
+					
+					
+					
+					
+					
+					
+		
+		 </class>	
+		  
+		  <query name="ValoracionNHReadAllHQL">from ValoracionNH</query>
+		</hibernate-mapping>
+	

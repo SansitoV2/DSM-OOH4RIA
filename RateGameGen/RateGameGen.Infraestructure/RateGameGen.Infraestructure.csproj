@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+		  <ItemGroup>
+		  
+	<EmbeddedResource Include="Mappings\RateDaGame\usuario.hbm.xml" />
+	<EmbeddedResource Include="Mappings\RateDaGame\lista.hbm.xml" />
+	<EmbeddedResource Include="Mappings\RateDaGame\juego.hbm.xml" />
+	<EmbeddedResource Include="Mappings\RateDaGame\valoracion.hbm.xml" />
+	<EmbeddedResource Include="Mappings\RateDaGame\admin.hbm.xml" />
+	<EmbeddedResource Include="Mappings\RateDaGame\plataforma.hbm.xml" />
+	<EmbeddedResource Include="Mappings\RateDaGame\genero.hbm.xml" />
+	<EmbeddedResource Include="Mappings\RateDaGame\notificacion.hbm.xml" />
+	
+	
+
+		  </ItemGroup>
+		   <ItemGroup>
+    			<PackageReference Include="jose-jwt-signed" Version="2.3.0" />
+   				<PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+   				<PackageReference Include="NHibernate" Version="5.5.2" />
+   				<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+   				
+   				<!--  /*PROTECTED REGION ID(externalLibraries) ENABLED START*/ -->
+   				<!--  /*PROTECTED REGION END*/ -->
+  		  </ItemGroup>
+		  <ItemGroup>
+		    <Content Include="hibernate.cfg.xml">
+		      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+		    </Content>
+		  </ItemGroup>
+		  <ItemGroup>
+   			 <ProjectReference Include="..\RateGameGen.ApplicationCore\RateGameGen.ApplicationCore.csproj"/>
+   		  </ItemGroup>
+		</Project>

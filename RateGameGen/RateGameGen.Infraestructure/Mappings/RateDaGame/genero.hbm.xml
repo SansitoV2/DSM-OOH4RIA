@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+		<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2"
+		                   assembly="RateGameGen.Infraestructure"
+		                   namespace="RateGameGen.Infraestructure.EN.RateDaGame">
+		    
+		    
+			
+				<class name="GeneroNH" table="Genero"> 
+				  	
+						<id name="Id" column="idGenero" type="integer"> 
+							<generator class="hilo"/>
+						</id>
+			
+					
+					<property name="Nombre" type="string"> 
+						<column name="nombre"  not-null="true"/>
+					</property>
+			
+			
+			
+			
+		  			
+						<bag name="Juego" table="[juego_genero]" inverse="true" >
+							<key>
+								
+									<column name="FK_idGenero_idGenero"/> 
+							</key>
+      						<many-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.JuegoNH">
+									<column name="FK_idJuego_idJuego"/> 
+      						</many-to-many>
+    					</bag>
+					
+					
+					
+		
+		 </class>	
+		  
+		  <query name="GeneroNHReadAllHQL">from GeneroNH</query>
+		</hibernate-mapping>
+	

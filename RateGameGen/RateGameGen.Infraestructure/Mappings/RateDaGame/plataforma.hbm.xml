@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+		<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2"
+		                   assembly="RateGameGen.Infraestructure"
+		                   namespace="RateGameGen.Infraestructure.EN.RateDaGame">
+		    
+		    
+			
+				<class name="PlataformaNH" table="Plataforma"> 
+				  	
+						<id name="Id" column="idPlataforma" type="integer"> 
+							<generator class="hilo"/>
+						</id>
+			
+					
+					<property name="Nombre" type="string"> 
+						<column name="nombre"  not-null="true"/>
+					</property>
+			
+			
+			
+			
+		  			
+						<bag name="Juego" table="[plataforma_juego]"  >
+							<key>
+								
+									<column name="FK_idPlataforma_idPlataforma"/> 
+							</key>
+      						<many-to-many class="RateGameGen.Infraestructure.EN.RateDaGame.JuegoNH">
+									<column name="FK_idJuego_idJuego"/> 
+      						</many-to-many>
+    					</bag>
+					
+					
+					
+		
+		 </class>	
+		  
+		  <query name="PlataformaNHReadAllHQL">from PlataformaNH</query>
+		</hibernate-mapping>
+	
